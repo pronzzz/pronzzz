@@ -4,8 +4,8 @@
     "removed": 833
   },
   "Discipline": {
-    "added": 12964,
-    "removed": 304
+    "added": 12986,
+    "removed": 306
   },
   "Fingerprint-classification": {
     "added": 2261,
@@ -32,7 +32,7 @@
     "removed": 0
   },
   "Wheelhouse": {
-    "added": 11101,
+    "added": 11145,
     "removed": 3029
   },
   "aegis": {
@@ -172,8 +172,8 @@
     "removed": 0
   },
   "inkflow": {
-    "added": 9697,
-    "removed": 4762
+    "added": 9731,
+    "removed": 4771
   },
   "jarvis-v": {
     "added": 0,
